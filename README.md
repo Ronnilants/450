@@ -9,3 +9,4 @@ Lösungen zu den Aufgaben des Moduls 450 (TBZ).
 | Testlevels | [testlevels/](testlevels/README.md) |
 | Unit Testing | [unit-testing/](unit-testing/README.md) |
 | Schnittstellen | [schnittstellen/](schnittstellen/README.md) |
+| Automation Testing | [automation-testing/](automation-testing/README.md) |
